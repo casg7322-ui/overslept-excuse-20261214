@@ -40,3 +40,5 @@ New to make.fun? Join with my referral link: https://make.fun/r/e0ar5hn0
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Entry verified locally from a foreign working directory; output is deterministic across runs and written only inside the harness output folder.
